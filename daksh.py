@@ -93,10 +93,10 @@ abhi_titles = [
 ]
 
 brand_nc_styles = [
-    f"{𝘼𝘽𝙐𝙎𝙄𝙑𝙀} ✘ {{t}} 🖤",
-    f"⚡ {𝘼𝘽𝙐𝙎𝙄𝙑𝙀} ⇝ {{t}} 🩸",
-    f"☠️ {{t}} × {𝘼𝘽𝙐𝙎𝙄𝙑𝙀} ☠️",
-    f"🖤 {𝘼𝘽𝙐𝙎𝙄𝙑𝙀} 𝆒 {{t}} 𝆓 🔥",
+    f"{BRAND_NAME} ✘ {{t}} 🖤",
+    f"⚡ {BRAND_NAME} ⇝ {{t}} 🩸",
+    f"☠️ {{t}} × {BRAND_NAME} ☠️",
+    f"🖤 {BRAND_NAME} 𝆒 {{t}} 𝆓 🔥",
 ]
 
 keng_styles = [
